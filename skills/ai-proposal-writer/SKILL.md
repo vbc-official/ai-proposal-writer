@@ -1,12 +1,7 @@
 ---
 name: ai-proposal-writer
-description: "Write persuasive B2B client proposals with scope, deliverables, timeline, ROI, and pricing tiers. Soạn đề xuất giải pháp và hồ sơ chào thầu dịch vụ B2B thuyết phục khách hàng."
-metadata:
-  title: "AI Proposal Writer"
-  group: "Global Bilingual"
-  target_users: "Agencies, B2B Sales, Freelancers / Agency, Kinh doanh B2B"
-  menu_categories: ["Business", "Documents", "Writing"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Proposal Writer: Write persuasive B2B client proposals with scope, deliverables, timeline, ROI, and pricing tiers. Soạn đề xuất giải pháp và hồ sơ chào thầu dịch vụ B2B thuyết phục khách hàng.
 ---
 
 # AI Proposal Writer
