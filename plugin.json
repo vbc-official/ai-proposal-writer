@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-proposal-writer",
   "homepage": "https://github.com/vbc-official",
-  "description": "Write persuasive B2B client proposals with scope, deliverables, timeline, ROI, and pricing tiers. Soạn đề xuất giải pháp và hồ sơ chào thầu dịch vụ B2B thuyết phục khách hàng. Target: Agencies, B2B Sales, Freelancers / Agency, Kinh doanh B2B.",
+  "description": "Write persuasive B2B client proposals with scope, deliverables, timeline, ROI, and pricing tiers | Soạn đề xuất giải pháp và hồ sơ chào thầu dịch vụ B2B thuyết phục khách hàng",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Draft a B2B service proposal, RFP response, consulting pitch, or agency retainer offer",
